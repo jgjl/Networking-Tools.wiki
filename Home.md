@@ -4,10 +4,10 @@ Welcome to the Networking-Tools wiki!
 
 ## Show queue length and statistics
 
-`tc -s -p qdisc show
-qdisc mq 0: dev eth0 root 
- Sent 787136348 bytes 1146663 pkt (dropped 0, overlimits 0 requeues 8004) 
- backlog 0b 0p requeues 8004`
+    tc -s -p qdisc show
+    qdisc mq 0: dev eth0 root 
+      Sent 787136348 bytes 1146663 pkt (dropped 0, overlimits 0 requeues 8004) 
+      backlog 0b 0p requeues 8004`
 
 # Open vSwitch
 
