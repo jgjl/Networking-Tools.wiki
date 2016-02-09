@@ -1,5 +1,14 @@
 Welcome to the Networking-Tools wiki!
 
+# Network Interfaces 
+
+Get get the peer ifindex of a veth interface with ethtool.
+
+    # ethtool -S veth1
+    NIC statistics:
+      peer_ifindex: 7
+
+
 # Queueing
 
 ## Show queue length and statistics
