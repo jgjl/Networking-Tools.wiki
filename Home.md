@@ -30,3 +30,7 @@ Details here: [Open vSwitch Advanced Features Tutorial](http://git.openvswitch.o
 
 Equivalent to `show mac address-table` on Cisco devices:
 `ovs-appctl fdb/show br0`
+
+## Show DPDK statistics
+
+`ovs-appctl dpif-netdev/pmd-stats-show`
